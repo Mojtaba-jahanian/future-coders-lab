@@ -1,0 +1,22 @@
+[
+  {
+    "code": "FC-B00-P08",
+    "title": "چرا پایتون؟",
+    "notebook": "books/book00_intro_to_python_ai/notebooks/page08_why_python.ipynb"
+  },
+  {
+    "code": "FC-B00-L01",
+    "title": "سلام دنیا",
+    "notebook": "books/book00_intro_to_python_ai/notebooks/lesson01_hello_world.ipynb"
+  },
+  {
+    "code": "FC-B00-L02",
+    "title": "اسم من",
+    "notebook": "books/book00_intro_to_python_ai/notebooks/lesson02_name_card.ipynb"
+  },
+  {
+    "code": "FC-B00-PRJ",
+    "title": "کارت معرفی هوشمند من",
+    "notebook": "books/book00_intro_to_python_ai/notebooks/project_my_smart_card.ipynb"
+  }
+]
